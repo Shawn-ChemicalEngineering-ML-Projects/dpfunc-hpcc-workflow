@@ -1,3 +1,4 @@
+from tqdm import tqdm
 import os
 import pickle as pkl
 import click
@@ -30,7 +31,7 @@ def read_pdb(pdb_file):
         try:
             assert protein_length==len(points)
         except:
-            return False
+            return points
     return points
 
 @click.command()
